@@ -20,4 +20,19 @@ Una vez compilado nuestro test sin errores, procedemos a la ejecución de los mi
 
 Nota: En este caso incluimos es gtest ya que en el comando de compilación hemos llamado gtest al archivo de salida en la opción "-o". De nuevo adaptar esto a cómo le queráis llamar.
 
+Una vez ejecutado deberia apareceros por pantalla algo similar a lo siguiente:
+
+    
+    [==========] Running 2 tests from 1 test case.                                                                  
+    [··········] Global test environment set-ip.                                                                  
+    [··········] 2 tests from ctest_calculadora                                                                  
+    [ RUN      ] ctest_calculadora.test_cal_run_tests                                                                  
+    [       OK ] ctest_calculadora.test_cal_run_tests (0 ms)                                                                  
+    [ RUN      ] ctest_calculadora.test_suma                                                                  
+    [       OK ] ctest_calculadora.test_suma (0 ms)                                                                  
+    [----------] 2 tests from ctest_calculadora (0 ms total)                                                                  
+
+    [----------] Global test environment tear-down                                                                  
+    [==========] 2 tests from 1 test case ran. (0 ms total)                                                                  
+    [  PASSED  ] 2 tests.                                                                 
 

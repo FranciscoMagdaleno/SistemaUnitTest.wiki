@@ -47,7 +47,7 @@ Al igual que en el caso anterior con Google Test, para compilar nuestros tests n
 
 Después de recordar esto, con el terminal en la carpeta del framework ejecutamos el siguiente comando, esta vez para el framework de CppUnit:  
             
- `g++ -DCPPUNIT_TEST_ENABLED AllTests.cpp test_calculadora.cpp ../Codi/calculadora.cpp -o cppUnit -lcppunit`
+ `g++ -DCPPUNIT_TEST_ENABLED AllTests.cpp test_clase.cpp ../Codi/calculadora.cpp -o cppUnit -lcppunit`
 
 Nota: En este caso incluimos ../Codi/ al archivo calculadora.cpp debido a que el este archivo se encuentra en la carpeta Codi, un directorio mas arriba del que esta situado el terminal. Adaptar este comando a vuestra estructura.
 

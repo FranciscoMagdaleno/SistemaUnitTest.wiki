@@ -6,11 +6,53 @@ Para poder realizar coverage testing necesitamos la herramienta gcov, la cual ya
 
 Para realizar coverage sobre nuestro codigo lo primero que tendremos que hacer es compilar nuestro codigo de una forma muy similar a la explicada en el apartado de compilacion y ejecución, solo tendremos que añadir un nuevo parametro al comando. Este nuevo parametro es `--coverage` quedando el comando de la siguiente forma:
 
+**Para Google Test**
+
 `g++ -DGOOGLE_TEST_ENABLED --coverage ../Codi/calculadora.cpp AllTests.cpp test_calculadora.cpp -o test -lgtest -lpthread`
 
-`g++ -DCPPUNIT_TEST_ENABLED --coverage ../Codi/calculadora.cpp AllTests.cpp test_calculadora.cpp -o test -lcppunit`
+**Para CppUnit**
 
-`./test`
+`g++ -DCPPUNIT_TEST_ENABLED --coverage ../Codi/calculadora.cpp AllTests.cpp test_clase.cpp -o test -lcppunit`
+
+> Nota: los resultados seran iguales en ambos casos. Estos comandos estan realizados dentro de la carpeta con los archivos de test.
+
+Una vez realizado uno de estos comandos se generaran los siguientes archivos:
+
+* calculadora.gcno
+* AllTests.gcno
+* test_clase.gcno
+* test
+
+A continuación debemos ejecutar el ejecutable que acabamos de crear, en este caso el archivo test de la siguiente forma `./test`. Esto nos generar algunos archivos más, en este caso:
+
+* calculadora.gcda
+* AllTests.gcda
+* test_clase.gcda
+
+Cuando ya hemos generados todos los archivos mencionados anteriormente, ya estamos dispuestos para obtener los resultados de nuestro coverage testing. Para ello, ejecutamos el siguiente comando:
 
 `gcov -abcfu calculadora.cpp`
 
+Esto nos mostrara por pantalla los resultados del coverage test de una forma similar a la siguiente:
+
+    Function '_ZN11Calculadora7calculaEv'
+    Lines executed: 86.67% of 15
+    No branches 
+    No calls
+
+    Function '_ZN11Calculadora5modulEv'
+    Lines executed: 100.00% of 5
+    No branches 
+    No calls
+                  ·
+                  ·
+                  ·
+    File '../Codi/calculadora.cpp'
+    Lines executed:61.64% of 73
+    Branches executed:21.95% of 41
+    Taken at least once:19.51% of 41
+    Calls executed:32.00% of 25
+    Creating 'calculadora.cpp.gcov'
+                  ·
+                  ·
+                  ·

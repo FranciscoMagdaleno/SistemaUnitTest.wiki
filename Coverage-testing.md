@@ -33,7 +33,7 @@ Cuando ya hemos generados todos los archivos mencionados anteriormente, ya estam
 
 `gcov -abcfu calculadora.cpp`
 
-Esto nos mostrara por pantalla los resultados del coverage test de una forma similar a la siguiente:
+Esto nos mostrará por pantalla los resultados del coverage test de una forma similar a la siguiente:
 
     Function '_ZN11Calculadora7calculaEv'
     Lines executed: 86.67% of 15

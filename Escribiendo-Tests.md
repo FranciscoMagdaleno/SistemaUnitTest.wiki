@@ -72,4 +72,4 @@ Después de estos dos sencillos pasos, ya podemos comenzar a crear los propios t
         CHECK_EQ_INT(7,c.calcula());
     }
         
-   Podeis encontrar toda la información acerca de las macros disponibles consultando el (referenciar el pdf de doxygen)    
+   Podeis encontrar toda la información acerca de las macros disponibles consultando la [documentación.](https://github.com/FranciscoMagdaleno/SistemaUnitTest/blob/master/SistemaUnitTest.pdf)    

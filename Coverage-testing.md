@@ -8,11 +8,11 @@ Para realizar coverage sobre nuestro codigo lo primero que tendremos que hacer e
 
 **Para Google Test**
 
-`g++ -DGOOGLE_TEST_ENABLED --coverage ../Codi/calculadora.cpp AllTests.cpp test_calculadora.cpp -o test -lgtest -lpthread`
+`g++ -DGOOGLE_TEST_ENABLED --coverage ../AppEjemplo/calculadora.cpp AllTests.cpp test_clase.cpp -o test -lgtest -lpthread`
 
 **Para CppUnit**
 
-`g++ -DCPPUNIT_TEST_ENABLED --coverage ../Codi/calculadora.cpp AllTests.cpp test_clase.cpp -o test -lcppunit`
+`g++ -DCPPUNIT_TEST_ENABLED --coverage ../AppEjemplo/calculadora.cpp AllTests.cpp test_clase.cpp -o test -lcppunit`
 
 > Nota: los resultados seran iguales en ambos casos. Estos comandos estan realizados dentro de la carpeta con los archivos de test.
 
@@ -47,7 +47,7 @@ Esto nos mostrará por pantalla los resultados del coverage test de una forma si
                   ·
                   ·
                   ·
-    File '../Codi/calculadora.cpp'
+    File '../AppEjemplo/calculadora.cpp'
     Lines executed:61.64% of 73
     Branches executed:21.95% of 41
     Taken at least once:19.51% of 41

@@ -9,9 +9,9 @@ Para compilar nuestros tests necesitamos incluir todos aquellos ficheros necesar
 
 Así pues, con el terminal en la carpeta del framework ejecutamos el siguiente comando:  
             
- `g++ -DGOOGLE_TEST_ENABLED AllTests.cpp test_clase.cpp ../Codi/calculadora.cpp -o gtest -lgtest -lpthread`
+ `g++ -DGOOGLE_TEST_ENABLED AllTests.cpp test_clase.cpp ../AppEjemplo/calculadora.cpp -o gtest -lgtest -lpthread`
 
-Nota: En este caso incluimos ../Codi/ al archivo calculadora.cpp debido a que el este archivo se encuentra en la carpeta Codi, un directorio mas arriba del que esta situado el terminal. Adaptar este comando a vuestra estructura.
+Nota: En este caso incluimos ../AppEjemplo/ al archivo calculadora.cpp debido a que este archivo se encuentra en la carpeta AppEjemplo, un directorio mas arriba del que esta situado el terminal. Adaptar este comando a vuestra estructura.
 
 ### Ejecución
 Una vez compilado nuestro test sin errores, procedemos a la ejecución de los mismos. Para ello simplemente ejecutamos el siguiente comando:
@@ -47,9 +47,9 @@ Al igual que en el caso anterior con Google Test, para compilar nuestros tests n
 
 Después de recordar esto, con el terminal en la carpeta del framework ejecutamos el siguiente comando, esta vez para el framework de CppUnit:  
             
- `g++ -DCPPUNIT_TEST_ENABLED AllTests.cpp test_clase.cpp ../Codi/calculadora.cpp -o cppUnit -lcppunit`
+ `g++ -DCPPUNIT_TEST_ENABLED AllTests.cpp test_clase.cpp ../AppEjemplo/calculadora.cpp -o cppUnit -lcppunit`
 
-Nota: En este caso incluimos ../Codi/ al archivo calculadora.cpp debido a que el este archivo se encuentra en la carpeta Codi, un directorio mas arriba del que esta situado el terminal. Adaptar este comando a vuestra estructura.
+Nota: En este caso incluimos ../AppEjemplo/ al archivo calculadora.cpp debido a que el este archivo se encuentra en la carpeta AppEjemplo, un directorio mas arriba del que esta situado el terminal. Adaptar este comando a vuestra estructura.
 
 ### Ejecución
 Otra vez igual que en el caso de Google Test, una vez compilado nuestro test sin errores, procedemos a la ejecución de los mismos. Para ello simplemente ejecutamos el siguiente comando:
@@ -61,7 +61,7 @@ Nota: En este caso ejecutamos cppUnit ya que en el comando de compilación hemos
 Una vez ejecutado deberia apareceros por pantalla algo similar a lo siguiente:
 
     
-    (anonymous namespace)::ctest_calculadoratest_cal_run_tests::runtest_cal_run_tests : OK
-    (anonymous namespace)::ctest_calculadoratest_suma::runtest_suma : OK 
+    tester::ctest_calculadoratest_cal_run_tests::runtest_cal_run_tests : OK
+    tester::ctest_calculadoratest_suma::runtest_suma : OK 
     OK (2)
 
